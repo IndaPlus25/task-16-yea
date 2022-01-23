@@ -1,15 +1,15 @@
 ### Deadline:
-This work should be completed before the exercise on **Friday 12th February**.
+This work should be completed before the exercise on **Friday 11th February**.
 
 ### Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-20/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
 
 ### Preparation
 You must read and answer the questions in the OLI material:
 
-- Read [Module 7: Hashtable](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=d6b30f33ac1f08881563b3b8605483fa) note: OLI material is underdevelopment through period 3!
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht20`
+- Read [Module 7: Hashtable](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba78ac1f0888050cfb08f8378d8b)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
 
 You may also want to read the former course text:
 * [Hash Tables explained](https://yourbasic.org/algorithms/hash-tables-explained/)
@@ -94,7 +94,7 @@ implementation**:
   possible to store two objects that are not equal, but have the same hash.
 * Your implementation **does not** have to resize dynamically (i.e. the amount
   of buckets may be constant).
-* **Work from the code skeleton in** [src/HashSet.java](src/HashSet.java).
+* **Work from the code skeleton in** [`src/HashSet.java`](src/HashSet.java).
 
 ##### Option 1
 Option 1 is to avoid arrays and use an `ArrayList` instead. Then
@@ -113,7 +113,7 @@ fashion in Java. The following, seemingly natural code:
 new LinkedList<T>[size];
 ```
 
-doesn't work. [HashSet.java](src/HashSet.java) is a skeleton that shows how you
+doesn't work. [`HashSet.java`](src/HashSet.java) is a skeleton that shows how you
 can get around this.
 
 ### Task 2 - Time Complexities for Data Structures
@@ -132,8 +132,8 @@ below. As usual you should **motivate your answers**.
 | Operation         | Sorted Array | Unsorted Singly Linked List | Hashtable (average) | Hashtable (worst) |
 | :-----------------| :------------| :---------------------------| :-------------------| :-----------------|
 | Search for key X  |              |              O(n)           |                     |                   |
-| Insert X at start |              |                             |                     |                   |
-| Remove X from end |              |                             |                     |                   |
+| Insert X          |              |                             |                     |                   |
+| Remove X          |              |                             |                     |                   |
 
 Example Motivation:
 - Unsorted Singly Linked List
@@ -179,13 +179,13 @@ tests neatly organized. This time around, the fact that a hash-based set bears
 some special traits in terms of hash collisions, the extending test class also
 includes tests of its own. Notable about this week is:
 
-* The abstract test class [SetTest](src/SetTest.java) contains tests that assert
+* The abstract test class [`SetTest`](src/SetTest.java) contains tests that assert
   the general behavior of a set. Remember that an abstract class cannot be
   instantiated, and thus, `SetTest` cannot be run with JUnit.
 * A few of the tests make use of streams. You don't have to use streams if you
   don't want to, it is fine to write loops instead. The first test method in
   `SetTest` explains what the stream does, and how to write it as a loop.
-* The extending test class [HashSetTest](src/HashSetTest.java) (which _can_ be
+* The extending test class [`HashSetTest`](src/HashSetTest.java) (which _can_ be
   run!) asserts some particular behavior of a hash-based set, namely when
   there are hash collisions. There is a helper class included at the very bottom
   of the test class, which has the same hash for every instance, but instances
