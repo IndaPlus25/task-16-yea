@@ -157,7 +157,7 @@ Example Motivation:
 > and worst case time complexities for these operations are the same, so it is
 > not interesting to calculate both.
 
-#### Task 16.33 - Dynamic Tables
+#### Task 16.3 - Dynamic Tables
 The `ArrayList` in Java is a convenient wrapper to make the primitive arrays
 more flexible.  However, arrays are fixed in size at the point of creation,
 i.e. they have a certain `capacity`. This means there is a cost involved if we
