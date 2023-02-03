@@ -1,23 +1,37 @@
-### Deadline:
-This work should be completed before the exercise on **Friday 11th February**.
+# Hashtables
+Hashtables solve the search cost that are associated with lists. They are fast in terms of all the Map ADT operations (add, remove, contains), but this comes at a cost in terms of their implementation. Furhtermore, the lifecycle of a hashtable is more complicated and changes how we reason about time complexity; instead of thinking about only the worst case, we think about the amortized time cost over a sequence of operations.
 
-### Instructions
+### 💀 Deadline
+This work should be completed before the exercise on **Friday 10th February**.
+
+### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-21/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
 
-### Preparation
-You must read and answer the questions in the OLI material:
+### 📝 Preparation
+- Read and answer questions in [Module 6: Hashtables](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=8af631b4ac1f08881e707a2677c26ce5)
+  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
+- You may also want to read the former course text:
+  - [Hash Tables explained](https://yourbasic.org/algorithms/hash-tables-explained/)
 
-- Read [Module 7: Hashtable](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=4664ba78ac1f0888050cfb08f8378d8b)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht21`
 
-You may also want to read the former course text:
-* [Hash Tables explained](https://yourbasic.org/algorithms/hash-tables-explained/)
+### ✅ Learning Goals
+* Implementing a hashtable in Java
+* Estimating the time complexity of data-structures
+* Understanding the behaviour of dynamic tables in Java
 
-Please commit any Java code developed to the [`src`](src) folder and any
-written answers to the [`docs`](docs) folder.
+### 🚨 Troubleshooting Guide
+If you have any questions or problems, follow this procedure: <br/>
 
-### Task 1 - Implement a hash table
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
+
+We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+
+### 🏛 Assignment
+
+#### Task 16.1 - Implement a hash table
 Hash tables are built into Java in the form of the classes `HashMap`,
 `Hashtable` (which is almost identical to `HashMap`) and `HashSet`, together
 with the methods `equals` and `hashCode` in the `Object` class. To use these
@@ -80,7 +94,7 @@ public interface Set<T> {
 The next section will give you some pointers on how to implement the `Set`
 interface.
 
-#### Practicalities
+##### Practicalities
 This assignment has some unexpected complications because arrays and generics
 work pretty poorly together in Java. There are two (reasonably good) solutions
 to this problem, and these are outlined in the next two subsections. Whichever
@@ -116,7 +130,7 @@ new LinkedList<T>[size];
 doesn't work. [`HashSet.java`](src/HashSet.java) is a skeleton that shows how you
 can get around this.
 
-### Task 2 - Time Complexities for Data Structures
+#### Task 16.2 - Time Complexities for Data Structures
 Estimate the _worst-case_ time complexity for a series of operations on the following:
 
 * Sorted Array
@@ -143,7 +157,7 @@ Example Motivation:
 > and worst case time complexities for these operations are the same, so it is
 > not interesting to calculate both.
 
-### Task 3 - Dynamic Tables
+#### Task 16.33 - Dynamic Tables
 The `ArrayList` in Java is a convenient wrapper to make the primitive arrays
 more flexible.  However, arrays are fixed in size at the point of creation,
 i.e. they have a certain `capacity`. This means there is a cost involved if we
@@ -201,3 +215,10 @@ includes tests of its own. Notable about this week is:
 As usual, you are to implement the test methods with a `fail("Not implemented")`
 statement! Note that **both `SetTest` and `HashSetTest` have unimplemented
 tests!**
+
+### 🙏 Acknowledgment
+This task was designed by:               <br>
+Simon Larsén                             <br>
+Anton Lyxell                             <br>
+Stefan Nilsson                           <br>
+Ric Glassey                              <br>
