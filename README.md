@@ -2,18 +2,17 @@
 Hashtables solve the search cost that are associated with lists. They are fast in terms of all the Map ADT operations (add, remove, contains), but this comes at a cost in terms of their implementation. Furhtermore, the lifecycle of a hashtable is more complicated and changes how we reason about time complexity; instead of thinking about only the worst case, we think about the amortized time cost over a sequence of operations.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 10th February**.
+This work should be completed before the exercise on **Friday 9th February**.
 
 ### 👩‍🏫 Instructions
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-22/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer questions in [Module 6: Hashtables](https://kth.oli.cmu.edu/jcourse/webui/syllabus/module.do?context=8af631b4ac1f08881e707a2677c26ce5)
-  - If you have not done so, goto https://kth.oli.cmu.edu/, signup and register for the course key `dd1338-ht22`
-- You may also want to read the former course text:
-  - [Hash Tables explained](https://yourbasic.org/algorithms/hash-tables-explained/)
-
+- Read and answer all questions in Module 7: [Hash Tables](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/hash_tables)
+- You can access the OLI material both:
+  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
+  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/hash_tables)
 
 ### ✅ Learning Goals
 * Implementing a hashtable in Java
@@ -23,8 +22,8 @@ For instructions on how to do and submit the assignment, please see the
 ### 🚨 Troubleshooting Guide
 If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-22/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-22/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
