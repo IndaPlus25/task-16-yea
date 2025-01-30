@@ -1,36 +1,41 @@
 # Hashtables
+
 Hashtables solve the search cost that are associated with lists. They are fast in terms of all the Map ADT operations (add, remove, contains), but this comes at a cost in terms of their implementation. Furhtermore, the lifecycle of a hashtable is more complicated and changes how we reason about time complexity; instead of thinking about only the worst case, we think about the amortized time cost over a sequence of operations.
 
 ### 💀 Deadline
-This work should be completed before the exercise on **Friday 9th February**.
+
+This work should be completed before the exercise on **Friday 7th February**.
 
 ### 👩‍🏫 Instructions
+
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-23/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
 
 ### 📝 Preparation
-- Read and answer all questions in Module 7: [Hash Tables](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/hash_tables)
-- You can access the OLI material both:
-  - via Canvas (see the [OLI Torus SE](https://canvas.kth.se/courses/42831/external_tools/4248) link in the left menu)
-  - or directly at this [webpage](https://qbl.sys.kth.se/sections/dd1338_ht23_algoritmer_och_dat/container/hash_tables)
+
+- Review the lecture slides on [Hashtables](https://docs.google.com/presentation/d/1cxCPQX0vCBRvFNjvT8nHIvJ6gvV1_6VXvUy0x-6JSrw/edit#slide=id.p)
+- Read and answer all questions in [Module 7: Hashtables](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/container/hash_tables)
 
 ### ✅ Learning Goals
-* Implementing a hashtable in Java
-* Estimating the time complexity of data-structures
-* Understanding the behaviour of dynamic tables in Java
+
+- Implementing a hashtable in Java
+- Estimating the time complexity of data-structures
+- Understanding the behaviour of dynamic tables in Java
 
 ### 🚨 Troubleshooting Guide
-If you have any questions or problems, follow this procedure: <br/>
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-23/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-23/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+If you have any questions or problems, follow this procedure:
+
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
-We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services  🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
+We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services 🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
 
 ### 🏛 Assignment
 
 #### Task 16.1 - Implement a hash table
+
 Hash tables are built into Java in the form of the classes `HashMap`,
 `Hashtable` (which is almost identical to `HashMap`) and `HashSet`, together
 with the methods `equals` and `hashCode` in the `Object` class. To use these
@@ -90,26 +95,29 @@ public interface Set<T> {
     int size();
 }
 ```
+
 The next section will give you some pointers on how to implement the `Set`
 interface.
 
 ##### Practicalities
+
 This assignment has some unexpected complications because arrays and generics
 work pretty poorly together in Java. There are two (reasonably good) solutions
 to this problem, and these are outlined in the next two subsections. Whichever
 option you pick, **the following requirements are placed on your
 implementation**:
 
-* To implement your hash method, use the `hashCode` method of the stored
+- To implement your hash method, use the `hashCode` method of the stored
   object. Every object in java has the `hashCode` method, as it is defined in
   `Object`, and every class extends `Object`.
-* Your implementation must handle hash collisions. That is to say it should be
+- Your implementation must handle hash collisions. That is to say it should be
   possible to store two objects that are not equal, but have the same hash.
-* Your implementation **does not** have to resize dynamically (i.e. the amount
+- Your implementation **does not** have to resize dynamically (i.e. the amount
   of buckets may be constant).
-* **Work from the code skeleton in** [`src/HashSet.java`](src/HashSet.java).
+- **Work from the code skeleton in** [`src/HashSet.java`](src/HashSet.java).
 
 ##### Option 1
+
 Option 1 is to avoid arrays and use an `ArrayList` instead. Then
 you can declare and create the hash table in the following way:
 
@@ -118,6 +126,7 @@ ArrayList<LinkedList<T>> table = new ArrayList<>();
 ```
 
 ##### Option 2
+
 If you'd rather use arrays, for efficiency-reasons, some more unexpected issues
 pop up. You can't actually create an array of generic lists in a type-safe
 fashion in Java. The following, seemingly natural code:
