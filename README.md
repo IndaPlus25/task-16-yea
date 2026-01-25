@@ -4,17 +4,17 @@ Hashtables solve the search cost that are associated with lists. They are fast i
 
 ### 💀 Deadline
 
-This work should be completed before the exercise on **Friday 7th February**.
+This work should be completed before the exercise on **Friday 6th February**.
 
 ### 👩‍🏫 Instructions
 
 For instructions on how to do and submit the assignment, please see the
-[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-24/course-instructions#assignments).
+[assignments section of the course instructions](https://gits-15.sys.kth.se/inda-25/course-instructions#assignments).
 
 ### 📝 Preparation
 
 - Review the lecture slides on [Hashtables](https://docs.google.com/presentation/d/1cxCPQX0vCBRvFNjvT8nHIvJ6gvV1_6VXvUy0x-6JSrw/edit#slide=id.p)
-- Read and answer all questions in [Module 7: Hashtables](https://qbl.sys.kth.se/sections/dd1338_ht24_algorithms_and_dat/container/hash_tables)
+- Read and answer all questions in [Module 7: Hashtables](https://qbl.sys.kth.se/sections/dd1338_algorithms_and_data_str/container/hash_tables)
 
 ### ✅ Learning Goals
 
@@ -26,8 +26,8 @@ For instructions on how to do and submit the assignment, please see the
 
 If you have any questions or problems, follow this procedure:
 
-1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-24/help/issues). Are other students asking about your problem?
-2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-24/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
+1. Look at this week's [posted issues](https://gits-15.sys.kth.se/inda-25/help/issues). Are other students asking about your problem?
+2. If not, post a question yourself by creating a [New Issue](https://gits-15.sys.kth.se/inda-25/help/issues/new). Add a descriptive title, beginning with "Task *x*: *summary of problem here*"
 3. Ask a TA in person during the [weekly lab](https://queue.csc.kth.se/Queue/INDA). Check your schedule to see when the next lab is.
 
 We encourage you to discuss with your course friends, but **do not share answers**! Similarily, use of AI services 🤖 are great to *help explain things*, but please **do not submit AI-generated solutions** - you must be both responsible for your own solutions and be able to explain them under examination.
@@ -138,7 +138,10 @@ new LinkedList<T>[size];
 doesn't work. [`HashSet.java`](src/HashSet.java) is a skeleton that shows how you
 can get around this.
 
+[Open an issue for Task 16.1](../../issues/new?title=Implement%20a%20hash%20table)
+
 #### Task 16.2 - Time Complexities for Data Structures
+
 Estimate the _worst-case_ time complexity for a series of operations on the following:
 
 * Sorted Array
@@ -165,7 +168,10 @@ Example Motivation:
 > and worst case time complexities for these operations are the same, so it is
 > not interesting to calculate both.
 
+[Open an issue for Task 16.2](../../issues/new?title=Time%20Complexities%20for%20Data%20Structures)
+
 #### Task 16.3 - Dynamic Tables
+
 The `ArrayList` in Java is a convenient wrapper to make the primitive arrays
 more flexible.  However, arrays are fixed in size at the point of creation,
 i.e. they have a certain `capacity`. This means there is a cost involved if we
@@ -194,6 +200,8 @@ Answer the following referring to this reference [source code for ArrayList](htt
 5. If 20 elements had been added to an empty ArrayList, what would the size of the internal array be?
 6. What is the worst, average, and best-case time complexity of the `add(E e)`
    method of `Arraylist`?
+
+[Open an issue for Task 16.3](../../issues/new?title=Dynamic%20Tables)
 
 ### Testing
 Just like in week 15, this week's testing makes use of inheritance to keep the
